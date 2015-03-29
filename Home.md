@@ -1,13 +1,12 @@
-Welcome to the Backgammon game wiki!
+Welcome to the Gobang game wiki!
 
-#五子棋单机版：
+## Gobang game
+1. this is a small windows games, can play single, also can double the war, or more melee.
+2. the realization of the infinite step undo, custom board ranks number, automatically save the mess function.
 
-*  **规则**：5子连成一线者胜
-
-* **特色**：
-1.   1、单人游戏，对于人机对战此款小游戏具备一定的智能性。
-2.   2、双人对战，更支持多人混战
-3.   3、棋盘残局保存功能
+##五子棋游戏
+1. 这是一款windows小游戏，可以单人玩，也可双人对战，或多人混战
+2. 实现了无限步悔棋，自定义棋盘行列数，自动保存残局的功能
 
 ![undefined](http://git.oschina.net/uploads/images/2015/0328/223913_f3d453c8_334438.png)
 
@@ -26,4 +25,3 @@ Welcome to the Backgammon game wiki!
 ![undefined](http://git.oschina.net/uploads/images/2015/0328/225844_b2a140d6_334438.png)
 ### （2）双击游戏对应的游戏记录，即可恢复至对应的棋局。
 ![undefined](http://git.oschina.net/uploads/images/2015/0328/230406_9d90f068_334438.png)
-
