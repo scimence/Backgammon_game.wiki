@@ -1,6 +1,6 @@
-Welcome to the Gobang game wiki!
+Welcome to the Backgammon game wiki!
 
-## Gobang game
+## Backgammon game (Gobang game)
 1. this is a small windows games, can play single, also can double the war, or more melee.
 2. the realization of the infinite step undo, custom board ranks number, automatically save the mess function.
 
